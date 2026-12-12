@@ -1,14 +1,11 @@
-import React from "react";
+import React, { lazy, Suspense } from "react";
 import "./index.css";
 import Cursor from "./components/Cursor";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
-import Skills from "./components/Skills";
-import Projects from "./components/Projects";
-import Experience from "./components/Experience";
-import Blogs from "./components/Blogs";
-import Contact from "./components/Contact";
 import { usePortfolioData } from "./hooks/usePortfolioData";
+
+const BelowFold = lazy(() => import("./components/BelowFold"));
 
 interface FooterProps {
   name: string;
@@ -27,18 +24,16 @@ function Footer({ name }: FooterProps): React.JSX.Element {
 
 export default function App(): React.JSX.Element {
   const data = usePortfolioData();
-  const { meta, skills, projects, experience, blogs, contact } = data;
+  const { meta } = data;
   return (
     <div className="min-h-screen bg-bg text-text font-sans">
       <Cursor />
       <Navbar resumeUrl={meta.resume_url} />
       <main>
         <Hero data={data} resumeUrl={meta.resume_url} />
-        <Skills skills={skills} />
-        <Projects projects={projects} />
-        <Experience experience={experience} />
-        <Blogs blogs={blogs} />
-        <Contact contact={contact} tagline={meta.contact_tagline} />
+        <Suspense fallback={null}>
+          <BelowFold data={data} />
+        </Suspense>
       </main>
       <Footer name={meta.name} />
     </div>
