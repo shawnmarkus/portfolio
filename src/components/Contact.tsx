@@ -80,7 +80,7 @@ export default function Contact({
       className="relative z-10 py-24 px-6 md:px-16 bg-surface text-center"
     >
       <div className="flex items-center justify-center gap-4 mb-12">
-        <span className="font-mono text-xs text-amber opacity-50">05</span>
+        <span className="font-mono text-xs text-amber/80">05</span>
         <h2 className="font-sans font-extrabold tracking-tight text-[clamp(1.8rem,3.5vw,2.6rem)]">
           Let's <em className="font-serif text-amber not-italic">Connect</em>
         </h2>

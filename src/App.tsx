@@ -26,21 +26,7 @@ function Footer({ name }: FooterProps): React.JSX.Element {
 }
 
 export default function App(): React.JSX.Element {
-  const { data, loading } = usePortfolioData();
-
-  if (loading) {
-    return (
-      <div className="min-h-screen bg-bg flex flex-col items-center justify-center gap-4">
-        <span className="font-mono text-sm text-amber tracking-widest">
-          // LOADING
-        </span>
-        <div className="w-40 h-0.5 bg-border rounded overflow-hidden">
-          <div className="w-1/2 h-full bg-amber animate-pulse" />
-        </div>
-      </div>
-    );
-  }
-
+  const data = usePortfolioData();
   const { meta, skills, projects, experience, blogs, contact } = data;
   return (
     <div className="min-h-screen bg-bg text-text font-sans">
