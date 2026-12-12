@@ -18,7 +18,7 @@ export interface SkillGroup {
 }
 
 export interface Project {
-  icon: string;
+  icon?: string;
   name: string;
   desc: string;
   stack: string[];

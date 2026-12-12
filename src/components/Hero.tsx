@@ -1,5 +1,4 @@
 import React from "react";
-import { useEffect, useRef } from "react";
 import type { PortfolioData } from "../types";
 
 interface AvatarProps {
@@ -17,10 +16,13 @@ function Avatar({ src, initials }: AvatarProps): React.JSX.Element {
           <img
             src={src}
             alt="Profile avatar"
+            width={288}
+            height={288}
+            fetchPriority="high"
             className="w-full h-full object-cover"
           />
         ) : (
-          <span className="font-sans font-extrabold text-5xl md:text-7xl text-amber opacity-40">
+          <span className="font-sans font-extrabold text-5xl md:text-7xl text-amber">
             {initials}
           </span>
         )}
@@ -38,13 +40,6 @@ export default function Hero({
   data,
   resumeUrl,
 }: HeroProps): React.JSX.Element {
-  const ref = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const timer = setTimeout(() => ref.current?.classList.add("visible"), 100);
-    return () => clearTimeout(timer);
-  }, []);
-
   const { name, initials, role, title, bio, avatar } = data.meta;
   const [first, ...rest] = name.split(" ");
   const avatarInitials =
@@ -62,10 +57,7 @@ export default function Hero({
       {/* Mobile: stack with avatar on top (flex-col-reverse). Desktop: two-column grid. */}
       <div className="w-full flex flex-col-reverse md:grid md:grid-cols-2 gap-10 md:gap-16 items-center">
         {/* Text */}
-        <div
-          ref={ref}
-          className="fade-up flex flex-col gap-5 text-center md:text-left items-center md:items-start"
-        >
+        <div className="flex flex-col gap-5 text-center md:text-left items-center md:items-start">
           <p className="font-mono text-xs text-amber uppercase tracking-[0.2em] flex items-center gap-3">
             <span className="hidden md:inline-block w-8 h-px bg-amber" />
             {role}

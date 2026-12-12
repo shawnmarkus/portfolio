@@ -5,8 +5,8 @@ React + Vite portfolio driven by a single JSON file.
 ## Quick start
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 ## Structure
@@ -16,8 +16,16 @@ src/
   components/   Navbar, Hero, Skills, Projects, Experience, Blogs, Contact
   hooks/        useInView.js  usePortfolioData.js
   data/         portfolio.json   ← all your content lives here
-  index.css     global design tokens
+  index.css     global design tokens + self-hosted @font-face rules
+public/
+  fonts/        latin-only woff2 files (Syne variable, DM Mono, Instrument Serif)
 ```
+
+## Performance notes
+
+- Fonts are self-hosted from `public/fonts`; the above-the-fold Syne and DM Mono faces are preloaded in `index.html`. There are no `fonts.googleapis.com` requests.
+- The bundled `portfolio.json` renders immediately. `VITE_DATA_URL` is a background refresh only, so it cannot block first paint.
+- Images: use WebP/AVIF (`<picture>` with both) for photos and screenshots, keep icons/favicons as SVG, always set `width`/`height`, use `loading="lazy"` below the fold and `fetchpriority="high"` for the avatar. Social/OG images should stay JPEG or PNG for compatibility.
 
 ## Update content without redeploying
 

@@ -10,7 +10,7 @@ export default {
         amber: "#f5a623",
         "amber-dim": "#9b6610",
         teal: "#2dd4bf",
-        muted: "#6b6b8a",
+        muted: "#8a8aab",
         text: "#e4e4f0",
         "text-dim": "#9898b8",
       },

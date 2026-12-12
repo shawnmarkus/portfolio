@@ -4,10 +4,10 @@
     "initials": "SS",
     "role": "Software Development Engineer",
     "title": "Building cloud-native systems & scalable backends",
-    "bio": "3+ years designing CI/CD pipelines, containerised deployments, and cloud infrastructure on AWS and GCP. Pivoting into DevOps / Platform Engineering with a focus on automation, observability, and developer experience.",
+    "bio": "4+ years designing CI/CD pipelines, containerised deployments, and cloud infrastructure on AWS and GCP. Pivoting into DevOps / Platform Engineering with a focus on automation, observability, and developer experience.",
     "location": "Noida, Uttar Pradesh",
     "avatar": "",
-    "resume_url": "https://drive.google.com/file/d/1A9uoeg5cG0rmFbF0E48ZFwJWy8LoDoXk/view?usp=sharing",
+    "resume_url": "https://drive.google.com/file/d/1svYmMWIkAp3nAn4FIGDt0ew3RInmdda-/view?usp=sharing",
     "contact_tagline": "Open to DevOps, Platform Engineering & Backend roles."
   },
   "tech_highlights": [
@@ -25,7 +25,16 @@
   "skills": [
     {
       "label": "Languages",
-      "tags": ["C", "C++", "Python", "JavaScript", "TypeScript", "SQL", "Java"]
+      "tags": [
+        "Go",
+        "C",
+        "C++",
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "SQL",
+        "Java"
+      ]
     },
     {
       "label": "Frameworks",
@@ -98,7 +107,6 @@
   "projects": {
     "professional": [
       {
-        "icon": "🤖",
         "name": "GenAI Support Chatbot",
         "desc": "LangChain + Pinecone powered chatbot delivering contextual responses, reducing manual support interactions by ~30%. Slack integration for real-time DB updates.",
         "stack": ["LangChain", "Pinecone", "Slack API", "Python"],
@@ -106,7 +114,6 @@
         "link": ""
       },
       {
-        "icon": "⚙️",
         "name": "CI/CD Pipeline Optimisation",
         "desc": "Redesigned GitHub Actions / Bitbucket Pipelines with strategic caching, cutting build times 40% with zero-downtime deployments.",
         "stack": ["GitHub Actions", "Bitbucket", "Docker", "AWS ECR"],
@@ -114,7 +121,6 @@
         "link": ""
       },
       {
-        "icon": "🕉️",
         "name": "Shaivam — Devotional App",
         "desc": "React Native app with custom SQLite music player, handling 1M+ concurrent requests during Maha Shivaratri. Google Maps temple itinerary module.",
         "stack": ["React Native", "TypeScript", "SQLite", "Google Maps"],
@@ -122,7 +128,6 @@
         "link": ""
       },
       {
-        "icon": "🏥",
         "name": "Hospital Management System",
         "desc": "Comprehensive HMS digitising hospital records, enabling real-time remote access for patient monitoring and document management.",
         "stack": ["Node.js", "MongoDB", "REST API"],
@@ -130,7 +135,6 @@
         "link": ""
       },
       {
-        "icon": "📅",
         "name": "Book OPD",
         "desc": "An online platform to book doctor appointments from home, with a serverless backend deployed on AWS infrastructure.",
         "stack": [
@@ -148,7 +152,6 @@
         "link": ""
       },
       {
-        "icon": "🏍️",
         "name": "Bikers",
         "desc": "A platform for biking enthusiasts to create rides, add participants from anywhere, and share live location while travelling.",
         "stack": [
@@ -168,7 +171,6 @@
     ],
     "personal": [
       {
-        "icon": "📋",
         "name": "Clipt",
         "desc": "A native macOS clipboard history manager that lives in the menu bar. Features include an LRU eviction algorithm, global Carbon hotkeys, and a launchd background daemon.",
         "stack": ["Swift", "SwiftUI", "AppKit", "macOS"],
@@ -176,7 +178,6 @@
         "link": "https://github.com/shawnmarkus/Clipt"
       },
       {
-        "icon": "🦀",
         "name": "ADB-logger",
         "desc": "High-performance desktop app to parse and visualise Android Debug Bridge logs, built with Rust and Tauri.",
         "stack": ["Rust", "Tauri"],
@@ -184,7 +185,6 @@
         "link": "https://github.com/shawnmarkus/adblogger"
       },
       {
-        "icon": "🌐",
         "name": "NetScope",
         "desc": "Network analysis tool that captures website network calls and user interactions, then generates AI-powered analytical reports with actionable insights for performance improvement and inspection.",
         "stack": ["React", "Node.js", "AI"],
@@ -192,7 +192,6 @@
         "link": "https://github.com/shawnmarkus/NetScope"
       },
       {
-        "icon": "⬇️",
         "name": "StreamDL",
         "desc": "Cross-platform desktop application for downloading HLS streams and videos, combining a Rust backend via Tauri with a React frontend for a seamless native experience.",
         "stack": ["Tauri", "Rust", "React"],
@@ -200,7 +199,6 @@
         "link": "https://github.com/shawnmarkus/streamDL"
       },
       {
-        "icon": "🚗",
         "name": "Commute Crew",
         "desc": "Custom carpooling platform with REST APIs and geolocation to maximise successful matches and reduce fuel consumption.",
         "stack": ["Node.js", "MongoDB", "REST APIs"],
@@ -208,7 +206,6 @@
         "link": "https://github.com/shawnmarkus/CommuteCrew"
       },
       {
-        "icon": "📧",
         "name": "Auto Email Reply",
         "desc": "Intelligent automated email reply system using OAuth2, saving 10+ hours of manual work per week.",
         "stack": ["Node.js", "OAuth2", "Gmail API"],
@@ -216,7 +213,6 @@
         "link": "https://github.com/shawnmarkus/AutoSendEmail"
       },
       {
-        "icon": "🎵",
         "name": "Spotify Playlist Importer",
         "desc": "Secure utility that seamlessly migrates any Spotify playlist to YouTube, eliminating platform lock-in.",
         "stack": ["Python", "Flask", "Spotify API", "YouTube API"],
@@ -277,6 +273,13 @@
       "excerpt": "I was asked by many beginners, and even I have also been through that phase where I always thought about going full scale (use Kubernetes...",
       "date": "May 11, 2026",
       "link": "https://medium.com/@shivamsharmaskp94/lets-answer-why-for-most-beginners-micro-services-scaling-084952664879"
+    },
+    {
+      "tag": "GenAi, MultiAgents, Tools",
+      "title": "The Multi-Agent Architecture: When and Why Should We Use It?",
+      "excerpt": "Our existing documentation-based RAG implementation couldn’t answer these questions because the information was dynamic and user-specific.",
+      "date": "Dec 10, 2026",
+      "link": "https://medium.com/@shivamsharmaskp94/the-multi-agent-architecture-when-and-why-should-we-use-it-1ad3f6765abe"
     }
   ],
   "contact": {

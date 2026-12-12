@@ -24,7 +24,6 @@ interface ProjectCardProps extends Project {
 }
 
 function ProjectCard({
-  icon,
   name,
   desc,
   stack,
@@ -42,11 +41,12 @@ function ProjectCard({
     >
       <div className="flex flex-col h-full border border-border bg-surface rounded-lg transition-all duration-300 group-hover:border-teal group-hover:-translate-y-1">
         <div className="p-6 flex-1">
-          <div className="text-2xl mb-4">{icon}</div>
-          <div className="font-bold text-base mb-2">
-            {name}
+          <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1 mb-3">
+            <h3 className="font-mono text-sm font-medium uppercase tracking-[0.08em] text-teal leading-snug">
+              {name}
+            </h3>
             {company && (
-              <span className="font-mono text-[0.65rem] text-muted font-normal ml-2">
+              <span className="font-mono text-[0.65rem] text-muted font-normal whitespace-nowrap">
                 @ {company}
               </span>
             )}
@@ -69,6 +69,7 @@ function ProjectCard({
               href={link}
               target="_blank"
               rel="noreferrer"
+              aria-label={`View ${name} project`}
               className="font-mono text-xs text-teal flex items-center gap-1 hover:opacity-80"
             >
               View <ExternalIcon />
